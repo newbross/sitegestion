@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Gestion BC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Gestion<span>BC</span></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="apropos.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Contactez-nous</h1>
+  <p>Une question, une soumission, un besoin spécifique? Remplissez le formulaire et nous vous reviendrons rapidement.</p>
+</section>
+
+<section>
+  <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST">
+    <div class="duo">
+      <div class="champ">
+        <label for="prenom">Prénom *</label>
+        <input type="text" id="prenom" name="prenom" required>
+      </div>
+      <div class="champ">
+        <label for="nom">Nom *</label>
+        <input type="text" id="nom" name="nom" required>
+      </div>
+    </div>
+
+    <div class="champ">
+      <label for="adresse_facturation">Adresse de facturation *</label>
+      <input type="text" id="adresse_facturation" name="adresse_facturation"
+             placeholder="Ex. : 123 rue Principale, Sorel-Tracy, QC J3P 1A1" required>
+    </div>
+
+    <div class="champ">
+      <label for="adresse_propriete">Adresse de la propriété à gérer *</label>
+      <input type="text" id="adresse_propriete" name="adresse_propriete"
+             placeholder="Ex. : 456 rue des Érables, Montréal, QC H2X 2Y3" required>
+    </div>
+
+    <div class="duo">
+      <div class="champ">
+        <label for="telephone">Numéro de téléphone *</label>
+        <input type="tel" id="telephone" name="telephone"
+               placeholder="450-123-4567" required>
+      </div>
+      <div class="champ">
+        <label for="courriel">Adresse courriel *</label>
+        <input type="email" id="courriel" name="courriel"
+               placeholder="vous@exemple.com" required>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 1.5rem;">
+      <button type="submit" class="btn">Envoyer ma demande</button>
+    </div>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Gestion BC — Projet personnel d'Ariane Beaudry et Fleurian Caro</p>
+</footer>
+
+</body>
+</html>
